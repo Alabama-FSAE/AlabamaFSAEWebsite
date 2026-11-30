@@ -338,6 +338,26 @@
       {
         "event": "Michigan",
         "placement": "5th"
+      },
+      {
+        "event": "Design",
+        "placement": "12th"
+      },
+      {
+        "event": "Acceleration",
+        "placement": "6th"
+      },
+      {
+        "event": "Skidpad",
+        "placement": "5th"
+      },
+      {
+        "event": "Autocross",
+        "placement": "8th"
+      },
+      {
+        "event": "Endurance",
+        "placement": "12th"
       }
     ],
     "leadership": [
