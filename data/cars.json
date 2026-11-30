@@ -423,8 +423,52 @@
     "award": "",
     "results": [
       {
-        "event": "Michigan",
+        "event": "Michigan Overall",
         "placement": "26th"
+      },
+      {
+        "event": "Michigan Design",
+        "placement": "20th"
+      },
+      {
+        "event": "Michigan Acceleration",
+        "placement": "31st"
+      },
+      {
+        "event": "Michigan Skidpad",
+        "placement": "17th"
+      },
+      {
+        "event": "Michigan Autocross",
+        "placement": "13th"
+      },
+      {
+        "event": "Michigan Endurance",
+        "placement": "DNF"
+      },
+      {
+        "event": "Lincoln Overall",
+        "placement": "22nd"
+      },
+      {
+        "event": "Lincoln Design",
+        "placement": "5th"
+      },
+      {
+        "event": "Lincoln Acceleration",
+        "placement": "39th"
+      },
+      {
+        "event": "Lincoln Skidpad",
+        "placement": "21st"
+      },
+      {
+        "event": "Lincoln Autocross",
+        "placement": "12th"
+      },
+      {
+        "event": "Lincoln Endurance",
+        "placement": "DNF"
       }
     ],
     "leadership": [
